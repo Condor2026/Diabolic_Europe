@@ -1,3 +1,3 @@
-Diabolic Alemania 
+Diabolic EUROPA
 Proximamente.
-Disponible en Dicembre 2026
+Disponible en Dicembre 2026 ;)
