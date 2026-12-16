@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.log
+*.tmp
+diabolic_europe.json
+diabolic_europe_backup.json
+url_cache_eu.json
+estado_fuentes_eu.json
+diabolic_export.*
+graficos_estaticos/
