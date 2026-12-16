@@ -166,7 +166,7 @@ The system:
 
 ### Start the server
 
-    python DEU.py --web --lang en
+    python Diabolic_Europe.py --web --lang en
 
 Open `http://localhost:5016` (configurable via `PUERTO`).
 
