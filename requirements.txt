@@ -1,0 +1,6 @@
+flask
+requests
+beautifulsoup4
+# optional: static PNG charts
+matplotlib
+networkx
