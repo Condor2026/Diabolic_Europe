@@ -214,7 +214,7 @@ Open `http://localhost:5016` (configurable via `PUERTO`).
 
 ### Clone and install
 
-    git clone https://github.com/condor2026/diabolic-europe.git
+    git clone https://github.com/condor2026/diabolic-europe
     cd diabolic-europe
     python -m venv .venv
     source .venv/bin/activate          # Windows: .venv\Scripts\activate
