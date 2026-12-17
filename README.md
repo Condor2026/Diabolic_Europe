@@ -222,8 +222,8 @@ Open `http://localhost:5016` (configurable via `PUERTO`).
 
 ### Clone and install
 
-    git clone https://github.com/condor2026/diabolic-europe
-    cd diabolic-europe
+    git clone https://github.com/condor2026/Diabolic_Europe
+    cd Diabolic_Europ
     python -m venv .venv
     source .venv/bin/activate          # Windows: .venv\Scripts\activate
     pip install flask requests beautifulsoup4
@@ -236,7 +236,7 @@ Open `http://localhost:5016` (configurable via `PUERTO`).
 
 ### Interactive menu
 
-    python DEU.py
+    python Diabolic_Europe.py
 
 ### Menu options
 
@@ -260,23 +260,23 @@ Open `http://localhost:5016` (configurable via `PUERTO`).
 
 ### Web server
 
-    python DEU.py --web
-    python DEU.py --web --lang en
-    python DEU.py --web --lang fr --port 5016
+    python Diabolic_Europe.py --web
+    python Diabolic_Europe.py --web --lang en
+    python Diabolic_Europe.py --web --lang fr --port 5016
 
 ### CLI scan
 
-    python DEU.py --scan all          # everything
-    python DEU.py --scan fd           # crime + street
-    python DEU.py --scan cyber        # cybercrime
-    python DEU.py --scan gov          # official alerts
+    python Diabolic_Europe.py --scan all          # everything
+    python Diabolic_Europe.py --scan fd           # crime + street
+    python Diabolic_Europe.py --scan cyber        # cybercrime
+    python Diabolic_Europe.py --scan gov          # official alerts
 
 ### Other options
 
-    python DEU.py --robots            # respect robots.txt
-    python DEU.py --auto 30           # auto-refresh every 30 min
-    python DEU.py --sensitivity strict
-    python DEU.py --help
+    python Diabolic_Europe.py --robots            # respect robots.txt
+    python Diabolic_Europe.py --auto 30           # auto-refresh every 30 min
+    python Diabolic_Europe.py --sensitivity strict
+    python Diabolic_Europe.py --help
 
 ---
 
