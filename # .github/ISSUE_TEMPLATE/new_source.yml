@@ -1,0 +1,50 @@
+# .github/ISSUE_TEMPLATE/new_source.yml
+---
+name: 📰 New Source Request
+about: Suggest a new media outlet, CERT or official feed to monitor
+title: "[SOURCE] "
+labels: ["source", "enhancement"]
+assignees: []
+---
+
+## 📰 Source details
+
+- **Name:**
+- **URL:**
+- **Country / region:** <!-- ISO code or country name -->
+- **Type:** <!-- faits_divers / cyber / gov -->
+- **Context:** <!-- crime / cyber / official -->
+- **RSS feed (optional):**
+- **Language(s):** <!-- fr / es / en / it / de / other -->
+
+## 🎯 Why this source matters
+
+<!-- Coverage, reliability, exclusivity, official status… -->
+
+## 🔍 Example articles
+
+<!-- 2–3 public article URLs that would be relevant. -->
+
+- 
+- 
+- 
+
+## 🤔 Classification expectation
+
+<!-- Which categories should it feed most? -->
+
+- [ ] Physical crime
+- [ ] Street conflicts
+- [ ] Cybercrime
+- [ ] War / hybrid threats
+- [ ] Official alerts
+
+## 🧩 Additional notes
+
+<!-- Anything else: terms of service, robots.txt, rate limits, paywall… -->
+
+## ✅ Checklist
+
+- [ ] The source is publicly accessible.
+- [ ] The source is relevant to the project scope (Europe).
+- [ ] I checked that the source is not already listed in `FUENTES_BASE`.
