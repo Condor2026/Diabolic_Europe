@@ -70,6 +70,8 @@
 
 ## 🎯 Description
 
+![Condor](panel.png)
+
 **DIABOLIC EUROPE** is an **OSINT monitoring** tool written in Python that collects, classifies and visualizes public information about:
 
 - 🚔 **Physical crime** — homicides, rapes, robberies, drug trafficking, assaults, arson, fraud…
