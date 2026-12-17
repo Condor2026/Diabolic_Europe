@@ -18,7 +18,7 @@ labels: sources
 - Kind: news / cybersecurity / official
 
 ## Diagnostics (broken sources)
-Output of `python diabolic_europe_v4.py --debug-fuente "NAME"`
+Output of `python Diabolic_Europe_v4.py --debug-fuente "NAME"`
 
 ## Checklist
 - [ ] Publicly accessible, no paywall
