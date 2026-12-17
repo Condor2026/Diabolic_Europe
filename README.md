@@ -1,6 +1,8 @@
 
 # 🔪 DIABOLIC EUROPE v3.0
 
+![Condor](DEU.jpg)
+
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=500&color=FF0000&center=true&vCenter=true&width=800&lines=DIABOLIC+EUROPE;OSINT+%7C+Python+%7C+Flask+%7C+Linux;Crime+%7C+Street+Conflicts+%7C+Cybercrime;70%2B+sources+%7C+40%2B+countries;Ransomware+%7C+Data+Breaches+%7C+Riots;Alarm+%7C+Official+Alerts+%7C+Indicators;%22United+in+diversity%22;PRs+Welcome+%7C+Communities+%7C+Code+is+Law" alt="Typing animation" />
 </p>
