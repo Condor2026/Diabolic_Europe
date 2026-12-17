@@ -166,6 +166,8 @@ The system:
 - **Export**: JSON, CSV, HTML, GeoJSON.
 - **Auto backup** and **duplicate cleanup**.
 
+![Condor2026](scan.png)
+
 ---
 
 ## 🖥️ Web panel
