@@ -223,7 +223,7 @@ Open `http://localhost:5016` (configurable via `PUERTO`).
 ### Clone and install
 
     git clone https://github.com/condor2026/Diabolic_Europe
-    cd Diabolic_Europ
+    cd Diabolic_Europe
     python -m venv .venv
     source .venv/bin/activate          # Windows: .venv\Scripts\activate
     pip install flask requests beautifulsoup4
