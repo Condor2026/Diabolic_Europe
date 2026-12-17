@@ -426,7 +426,7 @@ The Flask app exposes JSON endpoints under `/api/` for the web panel. Groups inc
 
 ## 👤 Author
 
-**Condor2026 / SpectrumSecurity**
+**Condor2026 / ClearWhiteNet**
 *"United in diversity"*
 
 ---
