@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security vulnerability
+    url: https://github.com/Condor2026/Diabolic_Europe/security/advisories/new
+    about: Report vulnerabilities privately, not in a public issue.
