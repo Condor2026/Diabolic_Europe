@@ -3489,11 +3489,11 @@ def mostrar_banner_inicial():
     print(f"""
 {b}  ══════════════════════════════════════════════════════════════{z}
 {g}                        ★   ★   ★
-                     ★                 ★
-                   ★     D I A B O L I C    ★
-                   ★       E U R O P E      ★
-                     ★                 ★
-                        ★   ★   ★{z}
+                      ★                 ★
+                    ★   D I A B O L I C   ★
+                    ★     E U R O P E     ★
+                      ★                 ★
+                          ★   ★   ★{z}
 {b}  ══════════════════════════════════════════════════════════════{z}
 {g}   v{VERSION} · {t('app_sub')}{z}
 {b}   "{t('motto')}" · By Condor2026 · SpectrumSecurity{z}
