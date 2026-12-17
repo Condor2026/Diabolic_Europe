@@ -91,6 +91,8 @@ The system:
 
 > ⚠️ **For informational and OSINT research use on public sources only.** See [Legal notice](#-legal-notice-and-ethics).
 
+![Condor](panel2.png)
+
 ---
 
 ## ✨ Features
